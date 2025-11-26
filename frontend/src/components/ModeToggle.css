@@ -1,0 +1,30 @@
+.mode-toggle {
+  display: flex;
+  gap: 0.5rem;
+  background-color: #374151;
+  padding: 0.25rem;
+  border-radius: 0.5rem;
+}
+
+.mode-toggle button {
+  padding: 0.5rem 1rem;
+  border: none;
+  background-color: transparent;
+  color: #9ca3af;
+  cursor: pointer;
+  border-radius: 0.375rem;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.mode-toggle button:hover {
+  background-color: #4b5563;
+  color: white;
+}
+
+.mode-toggle button.active {
+  background-color: #3b82f6;
+  color: white;
+}
+
+

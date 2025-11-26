@@ -1,0 +1,134 @@
+.watchlist {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: #0f1422;
+}
+
+.watchlist-header {
+  padding: 15px;
+  border-bottom: 1px solid #1a1f3a;
+}
+
+.watchlist-header h3 {
+  font-size: 14px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.search-container {
+  padding: 15px;
+  border-bottom: 1px solid #1a1f3a;
+  background-color: #0a0e27;
+}
+
+.symbol-search-input {
+  width: 100%;
+  padding: 12px;
+  background-color: #0f1422;
+  border: 2px solid #1a1f3a;
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 14px;
+  font-family: 'Courier New', monospace;
+  transition: all 0.2s;
+}
+
+.symbol-search-input:focus {
+  outline: none;
+  border-color: #00ff88;
+  box-shadow: 0 0 10px rgba(0, 255, 136, 0.2);
+}
+
+.symbol-search-input::placeholder {
+  color: #666666;
+}
+
+.search-loading {
+  padding: 10px 0;
+  text-align: center;
+  color: #888888;
+  font-size: 12px;
+}
+
+.search-results {
+  margin-top: 10px;
+}
+
+.search-result-item {
+  padding: 12px;
+  background-color: #0f1422;
+  border: 1px solid #1a1f3a;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.2s;
+  margin-bottom: 8px;
+}
+
+.search-result-item:hover {
+  border-color: #00ff88;
+  background-color: #1a2f2a;
+  transform: translateX(3px);
+}
+
+.search-result-item.active {
+  border-color: #00ff88;
+  background-color: #1a2f2a;
+  border-left: 3px solid #00ff88;
+}
+
+.result-symbol {
+  font-weight: bold;
+  color: #ffffff;
+  font-size: 14px;
+  font-family: 'Courier New', monospace;
+}
+
+.result-price {
+  color: #00ff88;
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.search-no-results {
+  padding: 10px;
+  text-align: center;
+  color: #666666;
+  font-size: 12px;
+  font-style: italic;
+  margin-top: 10px;
+}
+
+.current-symbol-info {
+  padding: 15px;
+  border-top: 1px solid #1a1f3a;
+  background-color: #0a0e27;
+}
+
+.current-symbol-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background-color: #0f1422;
+  border: 1px solid #00ff88;
+  border-radius: 4px;
+}
+
+.current-symbol-name {
+  font-size: 16px;
+  font-weight: bold;
+  color: #ffffff;
+  font-family: 'Courier New', monospace;
+}
+
+.current-symbol-price {
+  font-size: 16px;
+  font-weight: bold;
+  color: #00ff88;
+  font-family: 'Courier New', monospace;
+}

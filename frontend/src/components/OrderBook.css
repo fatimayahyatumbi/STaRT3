@@ -1,0 +1,134 @@
+.orderbook {
+  background-color: #0f1422;
+  border-bottom: 1px solid #1a1f3a;
+  padding: 15px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.orderbook-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.orderbook-header h4 {
+  font-size: 12px;
+  font-weight: bold;
+  color: #ffffff;
+  text-transform: uppercase;
+}
+
+.exchange-badge {
+  font-size: 10px;
+  padding: 2px 6px;
+  background-color: #1a1f3a;
+  border-radius: 3px;
+  color: #888888;
+}
+
+.orderbook-content {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.orderbook-side {
+  flex: 1;
+}
+
+.side-header {
+  font-size: 10px;
+  font-weight: bold;
+  padding: 5px;
+  text-align: center;
+  border-radius: 3px;
+  margin-bottom: 5px;
+}
+
+.side-header.asks {
+  background-color: #2a1f1f;
+  color: #ff4444;
+}
+
+.side-header.bids {
+  background-color: #1f2a1f;
+  color: #00ff88;
+}
+
+.order-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.order-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 8px;
+  font-size: 11px;
+  font-family: 'Courier New', monospace;
+  border-radius: 2px;
+}
+
+.order-row.ask {
+  background-color: #1a0f0f;
+}
+
+.order-row.bid {
+  background-color: #0f1a0f;
+}
+
+.order-row .price {
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.order-row.ask .price {
+  color: #ff4444;
+}
+
+.order-row.bid .price {
+  color: #00ff88;
+}
+
+.order-row .quantity {
+  color: #888888;
+}
+
+.orderbook-spread {
+  padding: 8px;
+  text-align: center;
+  border-top: 1px solid #1a1f3a;
+  border-bottom: 1px solid #1a1f3a;
+  margin: 5px 0;
+}
+
+.last-price {
+  font-size: 14px;
+  font-weight: bold;
+  color: #ffffff;
+  font-family: 'Courier New', monospace;
+  margin-bottom: 3px;
+}
+
+.spread {
+  font-size: 10px;
+  color: #888888;
+}
+
+.orderbook-loading,
+.orderbook-error,
+.orderbook-empty {
+  padding: 20px;
+  text-align: center;
+  color: #888888;
+  font-size: 12px;
+}
+
+.orderbook-error {
+  color: #ff4444;
+}
+
+

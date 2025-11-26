@@ -1,0 +1,182 @@
+.smart-money-scanner {
+  background-color: #0f1422;
+  padding: 15px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.scanner-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #1a1f3a;
+}
+
+.scanner-header h3 {
+  font-size: 14px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.scan-button {
+  padding: 10px 20px;
+  background-color: #00ff88;
+  color: #0a0e27;
+  border: none;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: 'Courier New', monospace;
+}
+
+.scan-button:hover:not(:disabled) {
+  background-color: #00ffaa;
+  transform: scale(1.05);
+}
+
+.scan-button:disabled {
+  background-color: #666666;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.scanner-loading {
+  padding: 30px;
+  text-align: center;
+  color: #888888;
+  font-size: 13px;
+}
+
+.scanner-error {
+  padding: 15px;
+  background-color: #2a1f1f;
+  border: 1px solid #ff4444;
+  border-radius: 4px;
+  color: #ff4444;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+.scanner-empty {
+  padding: 40px 20px;
+  text-align: center;
+  color: #666666;
+  font-size: 12px;
+  font-style: italic;
+}
+
+.candidates-list {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.candidates-header {
+  padding: 10px;
+  background-color: #0a0e27;
+  border: 1px solid #1a1f3a;
+  border-radius: 4px;
+  margin-bottom: 10px;
+  font-size: 12px;
+  font-weight: bold;
+  color: #00ff88;
+  text-align: center;
+}
+
+.candidate-card {
+  background-color: #0a0e27;
+  border: 1px solid #1a1f3a;
+  border-radius: 4px;
+  padding: 12px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  gap: 12px;
+}
+
+.candidate-card:hover {
+  border-color: #00ff88;
+  background-color: #1a2f2a;
+  transform: translateX(3px);
+  box-shadow: 0 0 10px rgba(0, 255, 136, 0.2);
+}
+
+.candidate-rank {
+  font-size: 18px;
+  font-weight: bold;
+  color: #00ff88;
+  font-family: 'Courier New', monospace;
+  min-width: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.candidate-info {
+  flex: 1;
+}
+
+.candidate-symbol {
+  font-size: 16px;
+  font-weight: bold;
+  color: #ffffff;
+  font-family: 'Courier New', monospace;
+  margin-bottom: 8px;
+}
+
+.candidate-details {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 6px;
+  font-size: 11px;
+}
+
+.candidate-detail-row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.candidate-detail-row span:first-child {
+  color: #888888;
+}
+
+.candidate-price {
+  color: #00ff88;
+  font-weight: bold;
+  font-family: 'Courier New', monospace;
+}
+
+.candidate-confidence {
+  font-weight: bold;
+  font-family: 'Courier New', monospace;
+}
+
+.candidate-confidence.high {
+  color: #00ff88;
+}
+
+.candidate-confidence.medium {
+  color: #ffaa00;
+}
+
+.candidate-confidence.low {
+  color: #ff4444;
+}
+
+.candidate-target {
+  color: #00ff88;
+  font-weight: bold;
+}
+
+.candidate-score {
+  color: #00ff88;
+  font-weight: bold;
+  font-family: 'Courier New', monospace;
+}
+
+

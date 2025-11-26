@@ -1,0 +1,95 @@
+.advanced-view {
+  width: 100%;
+}
+
+.advanced-header {
+  background: white;
+  border-radius: 1rem;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.advanced-header h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 0.5rem;
+}
+
+.current-price-large {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 1rem;
+}
+
+.recommendation-badge {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  font-size: 1.125rem;
+}
+
+.recommendation-badge.strong-buy,
+.recommendation-badge.buy {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.recommendation-badge.strong-sell,
+.recommendation-badge.sell {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.recommendation-badge.hold {
+  background-color: #f3f4f6;
+  color: #374151;
+}
+
+.confidence-badge {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 400;
+  margin-top: 0.25rem;
+  opacity: 0.8;
+}
+
+.advanced-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 1.5rem;
+}
+
+.chart-section {
+  grid-column: 1 / -1;
+  background: white;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.scores-section,
+.patterns-section,
+.smart-money-section,
+.risk-section {
+  background: white;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.scores-section h3,
+.patterns-section h3,
+.smart-money-section h3,
+.risk-section h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #1f2937;
+}
+
+

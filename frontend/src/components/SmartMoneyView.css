@@ -1,0 +1,85 @@
+.smart-money-view {
+  width: 100%;
+}
+
+.no-signals {
+  padding: 2rem;
+  text-align: center;
+  color: #6b7280;
+  background-color: #f9fafb;
+  border-radius: 0.5rem;
+}
+
+.smart-money-signal {
+  padding: 1rem;
+  background-color: #f9fafb;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  border-left: 4px solid #10b981;
+}
+
+.signal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.status {
+  padding: 0.25rem 0.75rem;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.status.active {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.status.past {
+  background-color: #e5e7eb;
+  color: #374151;
+}
+
+.confidence {
+  font-size: 0.875rem;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.signal-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.price-info {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.875rem;
+}
+
+.price-info div {
+  color: #374151;
+}
+
+.difference {
+  font-weight: 600;
+}
+
+.difference.positive {
+  color: #10b981;
+}
+
+.difference.negative {
+  color: #ef4444;
+}
+
+.rationale {
+  font-size: 0.875rem;
+  color: #6b7280;
+  font-style: italic;
+}
+
+

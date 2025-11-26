@@ -1,0 +1,36 @@
+.menu-bar {
+  height: 30px;
+  background-color: #0f1422;
+  border-bottom: 1px solid #1a1f3a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 10px;
+  font-size: 12px;
+  user-select: none;
+}
+
+.menu-left,
+.menu-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  font-weight: bold;
+  color: #00ff88;
+  margin-right: 20px;
+}
+
+.menu-item {
+  padding: 5px 10px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.menu-item:hover {
+  background-color: #1a1f3a;
+}
+
+

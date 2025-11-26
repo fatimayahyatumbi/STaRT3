@@ -1,0 +1,49 @@
+.risk-metrics {
+  width: 100%;
+}
+
+.risk-level,
+.liquidity-status,
+.risk-reward {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background-color: #f9fafb;
+  border-radius: 0.5rem;
+}
+
+.risk-level .label,
+.liquidity-status .label,
+.risk-reward .label {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.risk-level .value,
+.liquidity-status .value {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.liquidity-status .value.passed {
+  color: #10b981;
+}
+
+.liquidity-status .value.failed {
+  color: #ef4444;
+}
+
+.liquidity-detail {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-top: 0.5rem;
+}
+
+.risk-reward .value {
+  font-size: 1rem;
+  color: #374151;
+  margin-top: 0.25rem;
+}
+
+

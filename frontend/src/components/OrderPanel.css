@@ -1,0 +1,137 @@
+.order-panel {
+  background-color: #0f1422;
+  padding: 15px;
+  flex: 1;
+}
+
+.panel-header h3 {
+  font-size: 14px;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+
+.order-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.form-group label {
+  font-size: 11px;
+  color: #888888;
+  text-transform: uppercase;
+}
+
+.form-group input,
+.form-group select {
+  padding: 8px;
+  background-color: #0a0e27;
+  border: 1px solid #1a1f3a;
+  border-radius: 3px;
+  color: #ffffff;
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #00ff88;
+}
+
+.symbol-input {
+  background-color: #1a1f3a !important;
+  cursor: not-allowed;
+}
+
+.order-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.buy-button,
+.sell-button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 3px;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  font-family: 'Courier New', monospace;
+}
+
+.buy-button {
+  background-color: #00ff88;
+  color: #0a0e27;
+}
+
+.buy-button:hover:not(:disabled) {
+  background-color: #00cc6a;
+}
+
+.sell-button {
+  background-color: #ff4444;
+  color: #ffffff;
+}
+
+.sell-button:hover:not(:disabled) {
+  background-color: #cc3333;
+}
+
+.buy-button:disabled,
+.sell-button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.order-message {
+  padding: 10px;
+  border-radius: 3px;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.order-message.success {
+  background-color: #1f2a1f;
+  color: #00ff88;
+  border: 1px solid #00ff88;
+}
+
+.order-message.error {
+  background-color: #2a1f1f;
+  color: #ff4444;
+  border: 1px solid #ff4444;
+}
+
+.order-info {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #1a1f3a;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 0;
+  font-size: 12px;
+}
+
+.info-item span:first-child {
+  color: #888888;
+}
+
+.info-item span:last-child {
+  color: #ffffff;
+  font-family: 'Courier New', monospace;
+}
+
